@@ -758,3 +758,95 @@ tr.sep td{border-top:2px solid var(--line)}
 .fwrap .form .btn{justify-self:stretch!important;text-align:center;justify-content:center;height:52px;padding-top:0;padding-bottom:0;border-radius:10px;display:inline-flex;align-items:center}
 .fwrap .fmsg:empty{display:none}
 .ctab .card{background:transparent;border:0;border-left:4px solid #6E1A35;border-radius:0;padding:6px 0 6px 20px}
+
+/* ===== Sample reports page and Product page reports block (added 22 Dec 2026). Scoped to new class names only. ===== */
+.rpt{background:var(--card);border-radius:var(--r);padding:32px 34px;margin-bottom:28px;color:var(--cfg)}
+.rpt h3{font-size:1.35rem;margin:0 0 4px}
+.rpt .rmeta{color:var(--cfg2);font-size:.92rem;margin-bottom:22px;padding-bottom:18px;border-bottom:1.5px solid var(--ink)}
+.rpt .rsec{display:flex;align-items:center;gap:12px}
+.rpt .rsec b{font-family:var(--head);font-size:1.1rem;letter-spacing:-.01em}
+.rpt .rtag{border:1.5px solid var(--cfg2);color:var(--cfg2);border-radius:6px;padding:2px 9px;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.rpt .rtag.ml{border-color:var(--burg);color:var(--burg)}
+.rpt .rk{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:12px}
+.rpt .rk.r4{grid-template-columns:repeat(4,1fr)}
+.rpt .rk>div{background:#FBF9F5;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.rpt .rk i{display:block;font-style:normal;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cfg2)}
+.rpt .rk b{display:block;font-family:var(--head);font-size:1.7rem;letter-spacing:-.02em;margin:2px 0}
+.rpt .rk small{display:block;color:var(--cfg2);font-size:.78rem;line-height:1.35}
+.rpt .rnote{color:var(--cfg2);font-size:.86rem;margin:0 0 20px;max-width:60em}
+.rpt .rwk{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-bottom:26px}
+.rpt .rwk>div{display:grid;gap:7px}
+.rpt .rwk h5{margin:0 0 2px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cfg2);font-weight:700}
+.rpt .brow{display:grid;grid-template-columns:56px 1fr 40px;align-items:center;gap:10px;font-size:.84rem}
+.rpt .brow .bar{height:11px;background:#FBF9F5;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.rpt .brow .bar i{display:block;height:100%;background:var(--navy2)}
+.rpt .brow .bar i.ot{background:var(--burg)}
+.rpt .brow span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.rpt table{width:100%;border-collapse:collapse;font-size:.92rem}
+.rpt th{text-align:left;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:var(--cfg2);padding:8px 10px;border-bottom:1.5px solid var(--line)}
+.rpt td{padding:11px 10px;border-bottom:1px solid var(--line)}
+.rpt td:first-child{font-weight:600}
+.rpt td.n{font-weight:700}
+.rpt .rband{margin:18px 0 0;padding:14px 18px;background:#FBF9F5;border:1px solid var(--line);border-left:4px solid var(--burg);border-radius:10px;font-size:.98rem}
+.rpt .rband b{color:var(--burg)}
+.rpt .rtbl-wrap{overflow-x:auto}
+.rsample{text-align:center;color:var(--fg2);font-size:.9rem;margin:6px 0 26px}
+.rplans{margin-top:10px;padding-left:18px;border-left:4px solid var(--burg);max-width:52em}
+.rplans b{display:block;margin-bottom:4px}
+@media (max-width:820px){
+ .rpt{padding:22px 18px}
+ .rpt .rk,.rpt .rk.r4{grid-template-columns:1fr 1fr}
+ .rpt .rwk{grid-template-columns:1fr;gap:24px}
+ .rpt table{font-size:.85rem}
+ .rpt .hm{display:none}
+}
+.rpt table small{color:var(--cfg2);font-size:.78rem}
+.rpt .mu{color:var(--cfg2);font-weight:400}
+.rpt table.heat td.hc{text-align:center;font-weight:600;border:2px solid var(--card);padding:12px 8px}
+.rpt table.heat td.hc.e{background:#FBF9F5}
+.rpt table.heat th{text-align:center}
+.rpt table.heat th:first-child,.rpt table.heat td:first-child{text-align:left}
+.rpt[id]{scroll-margin-top:96px}
+.rjump{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.rjump a{border:1.5px solid var(--ink);border-radius:999px;padding:7px 18px;font-weight:600;font-size:.95rem;text-decoration:none;color:var(--ink)}
+.rjump a:hover{background:var(--ink);color:#fff}
+.rpt .rsec{margin:38px 0 14px}
+.rpt .rmeta+.rsec{margin-top:0}
+.rpt .rnote+.rwk,.rpt .rk+.rnote{margin-top:0}
+/* Product page: architecture diagram and points */
+/* architecture diagram */
+.rarch{margin:34px 0 8px}
+.rarch .adsk{width:100%;height:auto;display:block;background:var(--card);border-radius:var(--r);padding:14px}
+.rarch .amob{display:none}
+.rgrid{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rgrid li{background:var(--card);border-radius:var(--r);padding:20px 22px;font-size:.98rem;border-top:4px solid var(--burg)}
+.rgrid li b{display:block;color:var(--ink);margin-bottom:6px;font-family:var(--head);font-size:1.02rem}
+@media (max-width:980px){.rgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){
+ .rarch .adsk{display:none}
+ .rarch .amob{display:block}
+ .rgrid{grid-template-columns:1fr}
+ .amob .mg{background:var(--card);border:1.5px solid #C9BFB0;border-radius:16px;padding:14px 16px;display:grid;gap:10px}
+ .amob h6{margin:0;font-size:.7rem;letter-spacing:.1em;color:var(--fg2);font-weight:700}
+ .amob .mb{background:#FBF9F5;border:1.5px solid var(--ink);border-radius:10px;padding:10px 14px;text-align:center}
+ .amob .mb b{display:block;font-size:.95rem}
+ .amob .mb small{display:block;color:var(--cfg2);font-size:.8rem}
+ .amob .mb.dash{border:1.5px dashed var(--burg);color:var(--burg);background:#fff}
+ .amob .mb.dash small{color:var(--burg)}
+ .amob .mb.burg{background:var(--burg);border-color:var(--burg);color:#fff}
+ .amob .mb.burg small{color:#fff;opacity:.9}
+ .amob .ma{text-align:center;color:var(--burg);font-weight:700;font-size:1.3rem;line-height:1.4}
+ .amob .mnn{width:100%;max-width:240px;margin:0 auto}
+ .amob .mbands{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+ .amob .mbands .chip{text-align:center;padding:6px 8px}
+ .amob .mcheck{margin:14px 0 0;font-size:.9rem;padding:12px 14px;border:1.5px solid var(--ink);border-radius:12px;background:var(--card)}
+}
+/* spacing + hover */
+.rarch .dcap{margin:16px 0 0}
+.rgrid{margin-top:48px}
+.rgrid li{transition:transform .2s ease,box-shadow .2s ease}
+.rgrid li:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(20,33,61,.14)}
+.adsk g.bx{transition:transform .2s ease;transform-box:fill-box;transform-origin:center;cursor:default}
+.adsk g.bx:hover{transform:scale(1.05)}
+.adsk g.bx:hover rect{stroke:#6E1A35}
+@media (hover:none){.rgrid li:hover{transform:none;box-shadow:none}}
